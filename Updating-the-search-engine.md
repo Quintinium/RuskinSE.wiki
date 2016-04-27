@@ -3,7 +3,7 @@
 3. After deleting the old XML files in this folder, upload your current collection of XML files. These should be the **exact** XML files were used to generate the current website with XSLT.
 4. Visit the search engine's update tool in your browser, at `http://english.selu.edu/humanitiesonline/ruskin/search/update.php`
 5. Wait for the update tool to completely finish. The update process will run for approximately two minutes, and progress will be shown as the update tool is running. Once the update tool is finished, it will display "Parsing complete!" at the bottom of the page.
-6. **IMPORTANT:** Verify that the update tool was able to successfully update the search engine's database. Under the "Parsing complete!" message, several statistics will be shown. Verify that these statistics seem appropriate, *and ensure that there were 0 database errors*. For example, a successful update might show the following important statistics:
+6. **IMPORTANT:** Verify that the update tool was able to successfully update the search engine's database. Under the "Parsing complete!" message, several statistics will be shown. Verify that these statistics seem appropriate, **and ensure that there were 0 database errors**. For example, a successful update might show the following important statistics:
 `Documents indexed: 160 
 Keywords indexed: 3496 
 Empty keywords: 4 
